@@ -1,6 +1,6 @@
-Welcome to James Israelson's wiki!
+# Welcome to James Israelson's wiki!
 
-# 🐍 Python
-# ☕ JavaScript
-# 🎾 Racket
-# 🎼 Matlab/Octave
+## 🐍 Python
+## ☕ JavaScript
+## 🎾 Racket
+## 🎼 Matlab/Octave
