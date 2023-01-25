@@ -1,3 +1,6 @@
+## Summary
+Python is a high-level programming language. It is dynamically typed, garbage collected, and interpreted, making it a great programming language for general purpose scripting. Python is versatile, supporting many paradigms including object oriented, procedural, and functional.
+
 ## Operators
 ### Arithmetic Operators
 ```python3
@@ -208,6 +211,41 @@ f.seek(7)
 f.write('this is written to the file')
 ```
 
+## Helpful Standard Libraries
+```python3
+# python includes many standard libraries with a wide array of functions
+# this allows programmers to focus on creating their own programs and not re-inventing the wheel
+
+# provides access to typical mathematical functions
+import math
+
+# generate pseudo-random numbers
+import random
+
+# create and evaluate regular expressions
+import re
+
+# print data in a nicer looking format
+import pprint
+
+# read and write csv files
+import csv
+
+# basic types for date and time
+import datetime
+
+# typical string operations
+import string
+
+# object serialization
+import pickle
+
+# json encoding and decoding
+import json
+
+# and many more...
+```
+
 ## Other
 ### Classes
 ```python3
@@ -230,4 +268,6 @@ class Animal:
 class Dog(Animal):
     breed: str
 ```
+
+### References
 
