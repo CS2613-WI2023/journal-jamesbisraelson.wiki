@@ -276,9 +276,9 @@ class Dog(Animal):
 ```
 
 ## References
-[Operators](https://www.w3schools.com/python/python_operators.asp)
-[Data](https://www.w3schools.com/python/python_operators.asp)
-[Control Flow](https://docs.python.org/3/tutorial/controlflow.html)
-[Input/Output](https://docs.python.org/3/tutorial/inputoutput.html)
-[Standard Libraries](https://docs.python.org/3/library/index.html)
-[Objects](https://docs.python.org/3/tutorial/classes.html)
+### [Operators](https://www.w3schools.com/python/python_operators.asp)
+### [Data](https://www.w3schools.com/python/python_operators.asp)
+### [Control Flow](https://docs.python.org/3/tutorial/controlflow.html)
+### [Input/Output](https://docs.python.org/3/tutorial/inputoutput.html)
+### [Standard Libraries](https://docs.python.org/3/library/index.html)
+### [Objects](https://docs.python.org/3/tutorial/classes.html)
