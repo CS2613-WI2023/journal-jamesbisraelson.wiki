@@ -120,6 +120,12 @@ my_dict['key1']
 # returns 'value1'
 ```
 
+### Tuples
+```python3
+# tuples are sequences that cannot be changed
+my_tuple = ('a', 'b', 'c')
+```
+
 
 ## Control Flow
 ### Functions
@@ -211,7 +217,7 @@ f.seek(7)
 f.write('this is written to the file')
 ```
 
-## Helpful Standard Libraries
+## Standard Libraries
 ```python3
 # python includes many standard libraries with a wide array of functions
 # this allows programmers to focus on creating their own programs and not re-inventing the wheel
@@ -246,7 +252,7 @@ import json
 # and many more...
 ```
 
-## Other
+## Objects
 ### Classes
 ```python3
 class Student:
@@ -269,5 +275,10 @@ class Dog(Animal):
     breed: str
 ```
 
-### References
-
+## References
+[Operators](https://www.w3schools.com/python/python_operators.asp)
+[Data](https://www.w3schools.com/python/python_operators.asp)
+[Control Flow](https://docs.python.org/3/tutorial/controlflow.html)
+[Input/Output](https://docs.python.org/3/tutorial/inputoutput.html)
+[Standard Libraries](https://docs.python.org/3/library/index.html)
+[Objects](https://docs.python.org/3/tutorial/classes.html)
