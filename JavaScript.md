@@ -1,9 +1,22 @@
 # My Review
-JavaScript is visually similar to Java, but it feels more like using Python. JavaScript is dynamically typed and interpreted, while still keeping the familiar syntax of Java. It can be run on the command line using Node.js or in the browser embedded in HTML. JavaScript is incredibly versatile, making it perfect for web programming. I enjoyed my time using JavaScript, but I feel like the assignments didn't highlight its strengths very well. I would have loved to see some code written in the browser, where most developers will be using JavaScript.
+JavaScript is visually similar to Java, but it feels more like using Python. JavaScript is dynamically typed and interpreted, while still keeping the familiar syntax of Java. It can be run on the command line using Node.js or in the browser embedded in HTML. JavaScript is incredibly versatile, making it perfect for web programming. I enjoyed my time using JavaScript, but I feel like the assignments didn't highlight its strengths very well. I would have loved to see some code written and executed in the browser, where many developers exclusively use JavaScript.
 
-JavaScript offers a ton of versatility compared to other languages. This can be a good thing and a bad thing. On one hand, it makes it easy to learn and rapidly iterate on an application. On the other hand, it makes JavaScript resources quite varied, and it is often tough to figure out why code works the way that it does.
+JavaScript offers a ton of versatility compared to other languages and there is a plethora of resources, guides, and information available online. This can be a good thing and a bad thing. On one hand, it makes it easy to learn and rapidly iterate on an application. On the other hand, it makes JavaScript resources quite varied, and it is often tough to figure out why code works the way that it does.
 
-Overall, I enjoyed JavaScript a lot. I have already used it during my co-ops and on my own time. I found this section of the course to be a good refresher.
+Overall, I enjoyed JavaScript a lot. I have already used it during my co-ops and on my own time. I found this section of the course to be a good refresher, but I will still stick to TypeScript when given the option.
+
+## Pros
+* Highly versatile
+* Good support for async programming
+* Large amount of resources
+* Easy to use
+* Great library support
+* Great package managers
+
+## Cons
+* Too many ways to do the same thing
+* Tends toward messy or poorly structured code
+* Some statements can be hard to read/follow (esp. if there are a lot of arrow functions).
 
 # Syntax and Semantics
 ## Variables ([Source](https://www.w3schools.com/js/js_variables.asp))
