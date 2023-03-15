@@ -228,7 +228,7 @@ Functional programming is the default paradigm in Racket. It makes use of the _d
 ```
 
 ## Object Oriented
-Racket offers object oriented programming through the racket/class module.
+Racket offers object oriented programming through the _racket/class_ module.
 
 ```racket
 (require racket/class)
