@@ -1,7 +1,7 @@
 # My Review
 Racket is unlike any other programming language I have used. It's unique visual style looks more like math equations than a programming language. At first, I found it very frustrating to use, but after working through the assignment questions, I found it really useful for designing recursive functions.
 
-Racket can be used for scripting and desktop applications. It comes with an IDE, DrRacket, which takes care of all development needs. I found the IDE frustrating to use, but it gets the job done. There are hardly any online resources for Racket compared to JavaScript, Python, or Java. It may be the most obscure language I have used. That being said, the official documentation for Racket is super detailed and helpful. My only problem is that the documentation's search is subpar, so it can be hard to find what you are looking for sometimes.
+Racket can be used for scripting and desktop applications. It comes with an IDE, DrRacket, which takes care of all development needs. I found the IDE frustrating to use, but it gets the job done. There are hardly any online resources for Racket compared to JavaScript, Python, or Java. It may be the most obscure language I have used. That being said, the official documentation for Racket is super detailed and helpful. My only problem is that the documentation's search is subpar, so it can be hard to find what you are looking for.
 
 Overall, I enjoyed using Racket. I did not think it was as big of a nightmare as other students have portrayed it to me in the past. However, I will probably never use Racket again as I think there are a plethora of better scripting languages that offer similar features without the frustrating quirks.
 
