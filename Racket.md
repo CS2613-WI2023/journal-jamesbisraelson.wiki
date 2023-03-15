@@ -27,7 +27,7 @@ it can be placed on multiple lines |#
 ```
 
 ## Variables ([Source](https://docs.racket-lang.org/guide/syntax-overview.html#%28part._.Definitions%29))
-Racket variables are created using _define_. Define binds an id to an expression. This can be a value or a function. Define is the basic building block of Racket.
+Racket variables are created using _define_. Define binds an _id_ to an _expression_. This can be a value or a function. Define is the basic building block of Racket.
 
 ### Define
 ```racket
