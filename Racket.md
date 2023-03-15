@@ -79,7 +79,7 @@ Functions, as discussed earlier, are created using _define_. Functions can then 
 ```
 
 ## Loops ([Source](https://learnxinyminutes.com/docs/racket/))
-Racket has support for loops, but it is way easier to just write a recursive function.
+Racket has support for loops, but often programmers will just define a recursive function.
 ### Tail Recursion
 ```racket
 (define (loop i)
