@@ -210,8 +210,6 @@ Racket provides many libraries for different tasks. Some are distributed with th
 ### [Gregor](https://docs.racket-lang.org/gregor/index.html)
 > Gregor is a date and time library for Racket.
 
-## Modules
-
 
 # Supported Paradigms ([Source](https://racket-lang.org/))
 JavaScript supports two main paradigms: Functional and Object Oriented.
