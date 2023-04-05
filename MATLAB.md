@@ -189,7 +189,7 @@ A = [12 62 93 -8] % matrix of data
 A = [12 62; 93 -8] % matrix with two rows and two columns
 ```
 
-## Libraries ((Source)[https://www.mathworks.com/help/simulink/libraries.html?s_tid=CRUX_topnav])
+## Libraries ([Source](https://www.mathworks.com/help/simulink/libraries.html?s_tid=CRUX_topnav))
 > A block library is a collection of blocks that you can use in a Simulink® model. You can create instances of blocks from built-in Simulink libraries, and you can make custom libraries for instances of blocks that you create. You can access the built-in libraries from the Simulink Library Browser. However, you cannot modify these libraries. To enable others to create custom blocks, you can create your own block library and add it to the Library Browser.
 >
 > Creating your own libraries is a useful componentization technique for:
