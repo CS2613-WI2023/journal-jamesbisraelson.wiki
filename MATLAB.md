@@ -138,7 +138,7 @@ switch dayString
 end
 ```
 
-## Plotting ((Source)[https://www.mathworks.com/help/matlab/ref/plot.html])
+## Plotting ([Source](https://www.mathworks.com/help/matlab/ref/plot.html))
 MATLAB can create a variety of plots. Here is a simple example.
 
 ```matlab
