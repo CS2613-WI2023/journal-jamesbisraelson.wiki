@@ -141,7 +141,7 @@ end
 # Data Structures and Libraries
 
 ## Built-In Datatypes ([Source](https://www.mathworks.com/help/matlab/data-types.html))
-Racket provides a variety of data types, each of which come with a set of procedures for manipulation of the data. I will go over a few common ones here.
+MATLAB provides a variety of data types. I will go over a few common ones here.
 
 ### Logical ([Source](https://www.mathworks.com/help/matlab/ref/logical.html))
 MATLAB uses 1 and 0 to represent true and false.
