@@ -27,19 +27,18 @@ second line
 ## Variables ([Source](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html))
 MATLAB variables are created in the same way as JavaScript. If the semi-colon is omitted, the result is printed out to the console.
 
-### Define
 ```matlab
 a = 1
-b = 'printed out to console'
+b = "printed out to console"
 
 c = '3'; 
-d = 'not printed out to console';
+d = "not printed out to console";
 ```
 
 ## Printing ([Source]())
 MATLAB can print to the terminal in a few ways.
 
-## fprintf() ([Source](https://www.mathworks.com/help/matlab/ref/fprintf.html))
+##D fprintf() ([Source](https://www.mathworks.com/help/matlab/ref/fprintf.html))
 Essentially the same as fprintf() in C. It can print to a file or the console with string formatting.
 
 ```matlab
@@ -47,210 +46,135 @@ fprintf('hello world')
 
 x = 15;
 y = 50;
-fprintf('x: %d, y: %d', x, y)
+fprintf("x: %d, y: %d", x, y)
 ```
 
 ### disp() ([Source](https://www.mathworks.com/help/matlab/ref/disp.html))
 Displays the value of variable without printing the variable name.
 
 ```matlab
-disp('hello world')
+disp("hello world")
 disp([15 50])
 ```
 
-## Style & Indentation ([Source](https://docs.racket-lang.org/style/Textual_Matters.html))
-Racket code can get very messy, but the official documentation has some style suggestions to help keep your code clean.
-```racket
-; all closing parentheses can be placed on the last line
-; whitespace is ignored, but two spaces are recommended for indentation
-(define (conversion f)
-  (* 5/9 (- f 32)))
+## Functions ([Source](https://www.mathworks.com/help/matlab/ref/function.html))
+Functions are defined using the _function_ keyword.
+
+```matlab
+function a = add(x, y)
+    a = x + y; % the return value is "a"
+end
 ```
 
-## Functions ([Source](https://docs.racket-lang.org/guide/define.html))
-Functions, as discussed earlier, are created using _define_. Functions can then be called using ().
+## Loops ([Source](https://www.mathworks.com/help/matlab/matlab_prog/loop-control-statements.html))
+MATLAB has while loops and for loops.
 
-```racket
-; lambda produces a procedure. the procedure is then mapped to an id using define
-(define some-func
-  (lambda x
-    (display x)))
-
-; shorthand for above
-(define (some-func x)
-  (display x))
-
-; call the function
-(display "this is a function call")
+### While
+```matlab
+while i < 100
+    i = i + 1;
+    disp(i)
+end
 ```
 
-## Loops ([Source](https://learnxinyminutes.com/docs/racket/))
-Racket has support for loops, but often programmers will just define a recursive function.
-### Tail Recursion
-```racket
-(define (loop i)
-  (when (< i 10)
-    (print i)
-    (loop (add1 i))))
-(loop 5)
-```
 ### For
-```racket
-(for ([i 10])
-  (print i))
+```matlab
+for i = 1:100
+    disp(i)
+end
 ```
 
-## Operators ([Source](https://learnxinyminutes.com/docs/racket/))
-Racket's operators are all defined as procedures.
-```racket
-(+ a b)  ; addition
-(- a b)  ; subtraction
-(* a b) ; multiplication
-(/ a b) ; division
+## Operators ([Source](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html))
+MATLAB has all the typical operators, although some have different symbols than C-style languages. Here are a few examples.
+```matlab
+% these can be used on numbers OR matrices
+a + b % addition
+a - b % subtraction
+a * b % multiplication
+a / b % division
+a ^ b % power
 
-(string-append "Hello " "world!") ; string concatenation
+a == b % equals
+a ~= b % not equals
+a >= b % greater than or equal to
+a <= b % less than or equal to
+a > b % greater than
+a < b % less than
 
-(= 3 3) ; equality for numbers
-(eq? pointer1 pointer2) ; equality if variables are the same object in memory
-(equal? (list a b) (list a b)) ; equality for lists and many other data structures
-
-(not a) ; not function
-(and a b) ; and function
-(or a b) ; or function
+a & b % logical AND
+a | b % logical OR
+a ~ b % logical NOT
 ```
 
-## Conditionals ([Source](https://docs.racket-lang.org/guide/conditionals.html))
-Racket has two forms of conditionals, _if_ and _cond_.
-```racket
-; if true it does the first expression, else it does the second
-(if (> a b)
-  (print "a > b")
-  (print "a <= b"))
+## Conditional Statements ([Source](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html))
+MATLAB has If, If-Else, If-ElseIf-Else, and Switch statements.
 
-; cond checks each condition in order. the last condition can be replaced by else
-(cond
-  [(> a b) (print "a > b")]
-  [(< a b) (print "a < b")]
-  [else (print "a == b")])
+### If
+```matlab
+if a < b
+    disp('a < b')
+elseif a > b
+    disp('a > b')
+else
+    disp('a == b')
+end
 ```
 
+### Switch
+```matlab
+switch dayString
+   case 'Monday'
+      disp('Start of the work week')
+   case 'Tuesday'
+      disp('Day 2')
+   case 'Wednesday'
+      disp('Day 3')
+   case 'Thursday'
+      disp('Day 4')
+   case 'Friday'
+      disp('Last day of the work week')
+   otherwise
+      disp('Weekend!')
+end
+```
 
 # Data Structures and Libraries
 
-## Built-In Datatypes ([Source](https://docs.racket-lang.org/guide/datatypes.html))
+## Built-In Datatypes ([Source](https://www.mathworks.com/help/matlab/data-types.html))
 Racket provides a variety of data types, each of which come with a set of procedures for manipulation of the data. I will go over a few common ones here.
 
-### Booleans
-Racket booleans are preceded by #. Anything other than false is evaluated as true.
+### Logical ([Source](https://www.mathworks.com/help/matlab/ref/logical.html))
+MATLAB uses 1 and 0 to represent true and false.
 
-```racket
-#t ; true
-#f ; false
+```matlab
+1 % true
+0 % false
 ```
 
-### Numbers
-Racket has exact and inexact numbers. Exact numbers can be integers or fractions. Inexact numbers are floating point numbers.
-```racket
-; exact
-1/2
--100
-100
-#e0.5 ; -> 1/2 (#e forces the number to evaluate as as exact)
-#x03BB ; hex
-#b1001 ; binary
-#o1352 ; octal
-
-; inexact
-0.5
-100.0
--100.0
-#i1/2 ; -> 0.5 (#e forces the number to evaluate as as exact)
+### Numbers ([Source](https://www.mathworks.com/help/matlab/numeric-types.html))
+MATLAB has integers, floating point numbers, complex numbers, infinity, and not a number.
+```matlab
+1 % integer
+1.2 % floating point
+2 + 3i % complex number with "i" as the imaginary part
+inf % infinity
+NaN % not a number
 ```
 
-### Characters
-Racket characters correspond to Unicode values and can be converted to integers. These usually print as #\ followed by the character.
+### String & Character Arrays ([Source](https://www.mathworks.com/help/matlab/characters-and-strings.html))
+A character array is a sequence of characters, just as a numeric array is a sequence of numbers.
 
-```racket
-#\A
-#\λ
-#\space
+A string array is a container for pieces of text. String arrays provide a set of functions for working with text as data.
 
-; conversion to integer
-(char->integer #\A) ; 65
+```matlab
+'character array'
+"string array"
 ```
 
-### Strings
-Racket Strings are fixed-length arrays of characters. They are surrounded by double quotes.
+### Matrices & Arrays ([Source](https://www.mathworks.com/help/matlab/characters-and-strings.html))
+Matrices and arrays are the fundamental representation of information and data in MATLAB. They have all the typical functionality of arrays in other programming languages, with the added bonus of matrix operations (similar to what you would see in Python's numpy). There are so many things that can be done with matrices in MATLAB, so it is hard to summarize here. Any operation that one might perform on a matrix comes built-in with MATLAB.
 
-```racket
-"Apple"
-"this is a string"
-"this is a two \n line string"
+```matlab
+A = [12 62 93 -8] % matrix of data
+A = [12 62; 93 -8] % matrix with two rows and two columns
 ```
-
-### Pairs & Lists
-Racket pairs join two arbitrary values. Lists are combinations of pairs that create a linked list.
-
-### Pairs
-```racket
-(cons 1 2) ; creates a pair
-
-(cdr (cons 3 4)) ; -> 3 (gets the first item of the pair)
-(car (cons 3 4)) ; -> 4 (gets the second item of the pair)
-```
-
-### Lists
-```racket
-(list 1 2 3 4) ; creates a list
-'(1 2 3 4) ; another way to create a list
-```
-
-## Libraries
-Racket provides many libraries for different tasks. Some are distributed with the language, while others are external and need to be downloaded.
-### [racket/draw](https://docs.racket-lang.org/draw/index.html)
-> Provides basic drawing tools, including drawing contexts such as bitmaps and PostScript files.
-### [pict](https://docs.racket-lang.org/pict/index.html)
-> Provides a more functional abstraction layer over racket/draw. This layer is especially useful for creating slide presentations with [Slideshow](https://docs.racket-lang.org/slideshow/index.html), but it is also useful for creating images for [Scribble](https://docs.racket-lang.org/scribble/index.html) documents or other drawing tasks.
-### [racket/gui](https://docs.racket-lang.org/gui/index.html)
-> Provides GUI widgets such as windows, buttons, checkboxes, text fields, and includes a sophisticated and extensible text editor.
-### [Gregor](https://docs.racket-lang.org/gregor/index.html)
-> Gregor is a date and time library for Racket.
-
-
-# Supported Paradigms ([Source](https://racket-lang.org/))
-JavaScript supports two main paradigms: Functional and Object Oriented.
-
-> While Racket is a functional language, it has offered a sub-language of classes and objects, mixins and traits, from the beginning. The macro-based implementation of a Java-like class system lives in a library and does not need any support from the core language. A Racket programmer can thus combine functional with object-oriented components as needed.
-
-## Functional
-Functional programming is the default paradigm in Racket. It makes use of the _define_ functionality.
-```racket
-(define (some-func x y)
-  (print (+ x y)))
-
-(some-func 4 5)
-```
-
-## Object Oriented
-Racket offers object oriented programming through the _racket/class_ module.
-
-```racket
-(require racket/class)
-
-(define book-class%  
-  (class object%
-    (field (pages 5))
-    (define/public (letters)
-      (* pages 500))
-    (super-new)))
-```
-
-# Under the Hood
-## Expressiveness ([Source](https://beautifulracket.com/appendix/why-racket-why-lisp.html))
-Racket is in the Lisp family of languages. It is a descendant of Scheme which descends from Lisp. Everything in Racket is an expression. This gives programmers a greater ability to express their ideas as code compared to other less expressive languages.
-
-## Bytecode ([Source](https://docs.racket-lang.org/guide/performance.html?q=compiler#%28part._.J.I.T%29))
-Racket compiles its source code to an internal bytecode format. Depending on the implementation of Racket, the bytecode can then be run on the host machine, or (like in the BC implementation) it is compiled to native code using a just-in-time or JIT compiler when the application is executed.
-
-## Modules  ([Source](https://docs.racket-lang.org/guide/Module_Syntax.html#%28part._module-syntax%29))
-Like many other programming languages, Racket allows programmers to define their own modules. These modules can then be saved to a .rkt file and _required_ in other Racket applications.
