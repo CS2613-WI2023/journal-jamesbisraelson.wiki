@@ -138,6 +138,16 @@ switch dayString
 end
 ```
 
+## Plotting ((Source)[https://www.mathworks.com/help/matlab/ref/plot.html])
+MATLAB can create a variety of plots. Here is a simple example.
+
+```matlab
+x = 0:pi/100:2*pi;
+y = sin(x);
+plot(x,y)
+```
+![Line Plot](https://www.mathworks.com/help/examples/graphics/win64/CreateLinePlotExample_01.png)
+
 # Data Structures and Libraries
 
 ## Built-In Datatypes ([Source](https://www.mathworks.com/help/matlab/data-types.html))
@@ -178,3 +188,27 @@ Matrices and arrays are the fundamental representation of information and data i
 A = [12 62 93 -8] % matrix of data
 A = [12 62; 93 -8] % matrix with two rows and two columns
 ```
+
+## Libraries ((Source)[https://www.mathworks.com/help/simulink/libraries.html?s_tid=CRUX_topnav])
+> A block library is a collection of blocks that you can use in a Simulink® model. You can create instances of blocks from built-in Simulink libraries, and you can make custom libraries for instances of blocks that you create. You can access the built-in libraries from the Simulink Library Browser. However, you cannot modify these libraries. To enable others to create custom blocks, you can create your own block library and add it to the Library Browser.
+>
+> Creating your own libraries is a useful componentization technique for:
+> * Providing frequently used, and seldom changed, modeling utilities
+> * Reusing components in a model or in multiple models
+
+# Supported Paradigms ([Source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html))
+MATLAB is a multi-paradigm programming language. These include:
+* [functional programming](https://en.wikipedia.org/wiki/Functional_programming)
+* [imperative programming](https://en.wikipedia.org/wiki/Imperative_programming)
+* [procedural programming](https://en.wikipedia.org/wiki/Procedural_programming)
+* [object-oriented programming (OOP)](https://en.wikipedia.org/wiki/Object-oriented_programming)
+
+# Under the Hood
+## Interpreted ([Source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html))
+MATLAB is an interpreted programming language. This means that the code is run, line-by-line without the need to compile first.
+
+## Compiler ([Source](https://www.mathworks.com/help/compiler/index.html))
+MATLAB has the ability to compile and run as a standalone application or web app. 
+
+## Desktop Environment ([Source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html))
+> The MATLAB® desktop environment helps you run commands, manage files, and view results. You can change the desktop layout and set preferences, such as fonts, keyboard shortcuts, and initial working folder.
